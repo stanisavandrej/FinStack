@@ -1,4 +1,5 @@
 import { useNavigation } from '@react-navigation/native';
+import { Image } from 'expo-image';
 import { useState } from 'react';
 import {
   Dimensions,
@@ -11,6 +12,8 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { COURSES } from '../data/courses';
+
+const PIG_IMG = require('../../assets/images/general/pig.png');
 import { useUserStore } from '../store/userStore';
 import AppTutorial from '../components/AppTutorial';
 import { Card, IcoBell, ProgressBar } from '../components/shared';
@@ -121,7 +124,7 @@ export default function HomeScreen() {
             )}
           </View>
           <View style={styles.xpRight}>
-            <Text style={styles.xpEmoji}>📊</Text>
+            <Image source={PIG_IMG} style={styles.pigImg} contentFit="contain" />
           </View>
         </View>
 
@@ -130,7 +133,7 @@ export default function HomeScreen() {
           <>
             <View style={styles.sectionRow}>
               <Text style={styles.sectionTitle}>En cours</Text>
-              <TouchableOpacity onPress={() => navigation.navigate('Courses')}>
+              <TouchableOpacity onPress={() => navigation.navigate('Courses', { screen: 'CoursesList' })}>
                 <Text style={styles.seeAll}>Voir tout</Text>
               </TouchableOpacity>
             </View>
@@ -168,7 +171,7 @@ export default function HomeScreen() {
           <>
             <View style={styles.sectionRow}>
               <Text style={styles.sectionTitle}>Commencer</Text>
-              <TouchableOpacity onPress={() => navigation.navigate('Courses')}>
+              <TouchableOpacity onPress={() => navigation.navigate('Courses', { screen: 'CoursesList' })}>
                 <Text style={styles.seeAll}>Voir tout</Text>
               </TouchableOpacity>
             </View>
@@ -291,7 +294,7 @@ const styles = StyleSheet.create({
   xpBar:   { marginTop: 2 },
   xpNext:  { fontFamily: F.body, fontSize: 11, color: 'rgba(255,255,255,0.45)', marginTop: 2 },
   xpRight: { alignItems: 'flex-end', justifyContent: 'center' },
-  xpEmoji: { fontSize: 48 },
+  pigImg:  { width: 90, height: 90 },
 
   // ── Section header ──
   sectionRow:   { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: S.sm },
