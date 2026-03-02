@@ -6,7 +6,7 @@
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "splash": {
-      "backgroundColor": "#FBF8F3"
+      "backgroundColor": "#F5F8F7"
     },
     "ios": {
       "supportsTablet": false,

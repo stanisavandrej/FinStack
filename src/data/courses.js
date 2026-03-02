@@ -13,8 +13,8 @@ export const COURSES = [
     "title": "C’est quoi l’argent ? (Histoire et rôle)",
     "description": "Comprendre les mécanismes économiques qui régissent notre quotidien.",
     "icon": "💰",
-    "color": "#F7A325",
-    "colorBg": "#FEF3DC",
+    "color": "#D4900A",
+    "colorBg": "#FEF8DC",
     "prerequisites": [],
     "lessons": [
       {
@@ -26,13 +26,27 @@ export const COURSES = [
             "id": "c1",
             "emoji": "🏛️",
             "title": "Avant l’argent : le troc",
-            "body": "Imagine : tu es agriculteur et tu veux du poisson. Tu dois trouver un pêcheur qui veut tes légumes. Pas simple, non ?\n\nC’est ce qu’on appelle le troc — l’échange direct d’un bien contre un autre. Le problème : il faut une « double coïncidence des besoins ». Toi tu veux du poisson, mais le pêcheur veut-il des tomates ?\n\nLe troc a fonctionné pendant des millénaires, mais il avait ses limites. Il fallait inventer quelque chose de mieux.\n\n💡 Le savais-tu ?\nLes Incas ont géré un empire immense sans monnaie ! Ils utilisaient un système de redistribution centralisée."
+            "body": "Imagine : tu es agriculteur et tu veux du poisson. Tu dois trouver un pêcheur qui veut tes légumes. Pas simple, non ?\n\nC’est ce qu’on appelle le troc — l’échange direct d’un bien contre un autre. Le problème : il faut une « double coïncidence des besoins ». Toi tu veux du poisson, mais le pêcheur veut-il des tomates ?\n\nLe troc a fonctionné pendant des millénaires, mais il avait ses limites. Il fallait inventer quelque chose de mieux."
+          },
+          {
+            "id": "c1-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Les Incas ont géré un empire immense sans monnaie ! Ils utilisaient un système de redistribution centralisée."
           },
           {
             "id": "c2",
             "emoji": "💰",
             "title": "Les premières monnaies",
-            "body": "Pour résoudre le problème du troc, les humains ont inventé des « monnaies marchandises » : des objets acceptés par tous comme moyen d’échange.\n\nCoquillages, sel, bétail, grains de cacao, perles… Chaque civilisation a eu sa monnaie. Le point commun : tout le monde lui faisait confiance.\n\nLe mot « salaire » vient du latin « salarium » — la ration de sel donnée aux soldats romains.\n\n💡 Le savais-tu ?\nSur l’île de Yap en Micronésie, la monnaie était des pierres géantes pouvant peser jusqu’à 4 tonnes ! On ne les déplaçait même pas : tout le monde savait à qui elles appartenaient."
+            "body": "Pour résoudre le problème du troc, les humains ont inventé des « monnaies marchandises » : des objets acceptés par tous comme moyen d’échange.\n\nCoquillages, sel, bétail, grains de cacao, perles… Chaque civilisation a eu sa monnaie. Le point commun : tout le monde lui faisait confiance.\n\nLe mot « salaire » vient du latin « salarium » — la ration de sel donnée aux soldats romains."
+          },
+          {
+            "id": "c2-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Sur l’île de Yap en Micronésie, la monnaie était des pierres géantes pouvant peser jusqu’à 4 tonnes ! On ne les déplaçait même pas : tout le monde savait à qui elles appartenaient."
           },
           {
             "id": "c3",
@@ -44,7 +58,14 @@ export const COURSES = [
             "id": "c4",
             "emoji": "📜",
             "title": "Le papier-monnaie",
-            "body": "Porter des sacs de pièces d’or pour acheter une maison, c’est lourd et dangereux. Solution : le billet de banque.\n\nLes premiers billets apparaissent en Chine au VIIe siècle. En Europe, c’est la Suède qui lance le premier billet en 1661.\n\nLe principe : au lieu de transporter l’or, tu déposes ton or à la banque et elle te donne un papier qui dit « je te dois X grammes d’or ». Ce papier, c’est le billet.\n\n💡 Le savais-tu ?\nMarco Polo était stupéfait de voir les Chinois utiliser du papier comme monnaie. En Europe, personne ne le croyait !"
+            "body": "Porter des sacs de pièces d’or pour acheter une maison, c’est lourd et dangereux. Solution : le billet de banque.\n\nLes premiers billets apparaissent en Chine au VIIe siècle. En Europe, c’est la Suède qui lance le premier billet en 1661.\n\nLe principe : au lieu de transporter l’or, tu déposes ton or à la banque et elle te donne un papier qui dit « je te dois X grammes d’or ». Ce papier, c’est le billet."
+          },
+          {
+            "id": "c4-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Marco Polo était stupéfait de voir les Chinois utiliser du papier comme monnaie. En Europe, personne ne le croyait !"
           },
           {
             "id": "c5",
@@ -56,7 +77,14 @@ export const COURSES = [
             "id": "c6",
             "emoji": "📅",
             "title": "1971 : Nixon et la fin de l’étalon-or",
-            "body": "Le 15 août 1971, le président américain Nixon annonce que le dollar n’est plus convertible en or. Boum.\n\nDepuis, aucune grande monnaie n’est adossée à de l’or. On appelle ça la « monnaie fiduciaire » (du latin « fiducia » = confiance).\n\nTon billet de 20 € ne vaut 20 € que parce que tout le monde accepte qu’il vaut 20 €. C’est un contrat de confiance collectif.\n\n💡 Le savais-tu ?\nLe papier et l’encre d’un billet de 500 € coûtent environ 12 centimes à fabriquer. Sa valeur est 100% basée sur la confiance."
+            "body": "Le 15 août 1971, le président américain Nixon annonce que le dollar n’est plus convertible en or. Boum.\n\nDepuis, aucune grande monnaie n’est adossée à de l’or. On appelle ça la « monnaie fiduciaire » (du latin « fiducia » = confiance).\n\nTon billet de 20 € ne vaut 20 € que parce que tout le monde accepte qu’il vaut 20 €. C’est un contrat de confiance collectif."
+          },
+          {
+            "id": "c6-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Le papier et l’encre d’un billet de 500 € coûtent environ 12 centimes à fabriquer. Sa valeur est 100% basée sur la confiance."
           },
           {
             "id": "c7",
@@ -68,7 +96,14 @@ export const COURSES = [
             "id": "c8",
             "emoji": "💻",
             "title": "La monnaie aujourd’hui : surtout numérique",
-            "body": "Surprise : la grande majorité de l’argent n’existe pas sous forme de billets ou de pièces. C’est juste des chiffres dans des ordinateurs.\n\nEn zone euro, les billets et pièces ne représentent qu’environ 10 % de la monnaie en circulation. Le reste ? Des écritures numériques dans les systèmes bancaires.\n\nQuand tu reçois ton salaire par virement, aucun billet ne bouge. Ta banque ajoute un chiffre sur ton compte, et celle de ton employeur enlève le même chiffre.\n\n💡 Le savais-tu ?\nEn Suède, les paiements en espèces représentent moins de 1 % des transactions. Certains commerces refusent même les billets !"
+            "body": "Surprise : la grande majorité de l’argent n’existe pas sous forme de billets ou de pièces. C’est juste des chiffres dans des ordinateurs.\n\nEn zone euro, les billets et pièces ne représentent qu’environ 10 % de la monnaie en circulation. Le reste ? Des écritures numériques dans les systèmes bancaires.\n\nQuand tu reçois ton salaire par virement, aucun billet ne bouge. Ta banque ajoute un chiffre sur ton compte, et celle de ton employeur enlève le même chiffre."
+          },
+          {
+            "id": "c8-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "En Suède, les paiements en espèces représentent moins de 1 % des transactions. Certains commerces refusent même les billets !"
           },
           {
             "id": "c9",
@@ -166,8 +201,8 @@ export const COURSES = [
     "title": "Comment fonctionne un prix ? (Offre, demande, inflation)",
     "description": "Comprendre les mécanismes économiques qui régissent notre quotidien.",
     "icon": "💰",
-    "color": "#F7A325",
-    "colorBg": "#FEF3DC",
+    "color": "#D4900A",
+    "colorBg": "#FEF8DC",
     "prerequisites": [],
     "lessons": [
       {
@@ -197,7 +232,14 @@ export const COURSES = [
             "id": "c4",
             "emoji": "📜",
             "title": "Le point de rencontre : le prix d’équilibre",
-            "body": "Le prix d’un bien se fixe là où l’offre rencontre la demande. C’est le prix d’équilibre.\n\nSi le prix est trop haut → il y a trop de stock, personne n’achète, le prix finit par baisser. Si le prix est trop bas → tout le monde veut acheter, il y a pénurie, le prix monte.\n\nLe marché s’autorrégule en permanence. C’est pour ça que les prix changent tout le temps.\n\n💡 Le savais-tu ?\nCe principe a été décrit par Adam Smith en 1776 dans « La Richesse des Nations ». Il parlait d’une « main invisible » qui guide les marchés."
+            "body": "Le prix d’un bien se fixe là où l’offre rencontre la demande. C’est le prix d’équilibre.\n\nSi le prix est trop haut → il y a trop de stock, personne n’achète, le prix finit par baisser. Si le prix est trop bas → tout le monde veut acheter, il y a pénurie, le prix monte.\n\nLe marché s’autorrégule en permanence. C’est pour ça que les prix changent tout le temps."
+          },
+          {
+            "id": "c4-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Ce principe a été décrit par Adam Smith en 1776 dans « La Richesse des Nations ». Il parlait d’une « main invisible » qui guide les marchés."
           },
           {
             "id": "c5",
@@ -319,8 +361,8 @@ export const COURSES = [
     "title": "Ton salaire : brut, net, charges — on décrypte ta fiche de paie",
     "description": "Comprendre les mécanismes économiques qui régissent notre quotidien.",
     "icon": "💰",
-    "color": "#F7A325",
-    "colorBg": "#FEF3DC",
+    "color": "#D4900A",
+    "colorBg": "#FEF8DC",
     "prerequisites": [],
     "lessons": [
       {
@@ -338,7 +380,14 @@ export const COURSES = [
             "id": "c2",
             "emoji": "💰",
             "title": "Les cotisations sociales : où va l’argent ?",
-            "body": "Les cotisations sociales sont prélevées sur ton salaire brut. Elles financent le modèle social français :\n\nSécurité sociale (maladie, maternité) — pour que tes soins médicaux soient remboursés.\n\nRetraite — pour financer les pensions des retraités actuels (et la tienne plus tard).\n\nChômage — pour Pôle emploi / France Travail, au cas où tu perds ton job.\n\nCSG et CRDS — des contributions supplémentaires pour financer la protection sociale.\n\n💡 Le savais-tu ?\nLa France est l’un des pays d’Europe où les cotisations sociales sont les plus élevées. En contrepartie, les soins médicaux, l’éducation et les allocations sont largement financés."
+            "body": "Les cotisations sociales sont prélevées sur ton salaire brut. Elles financent le modèle social français :\n\nSécurité sociale (maladie, maternité) — pour que tes soins médicaux soient remboursés.\n\nRetraite — pour financer les pensions des retraités actuels (et la tienne plus tard).\n\nChômage — pour Pôle emploi / France Travail, au cas où tu perds ton job.\n\nCSG et CRDS — des contributions supplémentaires pour financer la protection sociale."
+          },
+          {
+            "id": "c2-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "La France est l’un des pays d’Europe où les cotisations sociales sont les plus élevées. En contrepartie, les soins médicaux, l’éducation et les allocations sont largement financés."
           },
           {
             "id": "c3",
@@ -356,19 +405,40 @@ export const COURSES = [
             "id": "c5",
             "emoji": "🥇",
             "title": "Le prélèvement à la source (PAS)",
-            "body": "Depuis janvier 2019, ton impôt sur le revenu est prélevé directement sur ton salaire chaque mois. C’est le prélèvement à la source.\n\nTon employeur reçoit un taux de prélèvement de la part de l’administration fiscale et l’applique sur ton salaire. Il ne connaît pas le détail de ta situation fiscale.\n\nTu verras donc 3 montants clés sur ta fiche de paie : brut, net avant impôt, net après impôt.\n\n💡 Le savais-tu ?\nAvant 2019, les Français payaient leurs impôts en une ou plusieurs fois dans l’année. Le passage au prélèvement à la source était un changement majeur, mais la plupart des pays développés le faisaient déjà."
+            "body": "Depuis janvier 2019, ton impôt sur le revenu est prélevé directement sur ton salaire chaque mois. C’est le prélèvement à la source.\n\nTon employeur reçoit un taux de prélèvement de la part de l’administration fiscale et l’applique sur ton salaire. Il ne connaît pas le détail de ta situation fiscale.\n\nTu verras donc 3 montants clés sur ta fiche de paie : brut, net avant impôt, net après impôt."
+          },
+          {
+            "id": "c5-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Avant 2019, les Français payaient leurs impôts en une ou plusieurs fois dans l’année. Le passage au prélèvement à la source était un changement majeur, mais la plupart des pays développés le faisaient déjà."
           },
           {
             "id": "c6",
             "emoji": "📅",
             "title": "Lire ta fiche de paie : les grandes zones",
-            "body": "Une fiche de paie française est divisée en grandes zones :\n\nEn haut : tes infos et celles de l’entreprise (nom, numéro SIRET, convention collective).\n\nAu milieu : le détail des cotisations — chaque ligne montre une cotisation (santé, retraite, chômage…) avec le taux salarial et patronal.\n\nEn bas : le récapitulatif — net à payer avant et après impôt, cumuls annuels, congés.\n\n💡 Le savais-tu ?\nDepuis 2018, la fiche de paie a été simplifiée : les cotisations sont regroupées par thème (santé, retraite, etc.) au lieu d’être listées une par une. C’était encore plus indigeste avant !"
+            "body": "Une fiche de paie française est divisée en grandes zones :\n\nEn haut : tes infos et celles de l’entreprise (nom, numéro SIRET, convention collective).\n\nAu milieu : le détail des cotisations — chaque ligne montre une cotisation (santé, retraite, chômage…) avec le taux salarial et patronal.\n\nEn bas : le récapitulatif — net à payer avant et après impôt, cumuls annuels, congés."
+          },
+          {
+            "id": "c6-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Depuis 2018, la fiche de paie a été simplifiée : les cotisations sont regroupées par thème (santé, retraite, etc.) au lieu d’être listées une par une. C’était encore plus indigeste avant !"
           },
           {
             "id": "c7",
             "emoji": "🔄",
             "title": "Le SMIC : le salaire minimum en France",
-            "body": "Le SMIC (Salaire Minimum Interprofessionnel de Croissance) est le salaire horaire minimum légal en France.\n\nEn 2024, le SMIC brut est d’environ 11,65 €/heure, soit environ 1 766,92 € brut/mois pour 35h. En net, ça donne environ 1 398,69 €.\n\nLe SMIC est réévalué chaque année en fonction de l’inflation et de l’évolution des salaires.\n\n💡 Le savais-tu ?\nEnviron 17 % des salariés français sont au SMIC ou très proches."
+            "body": "Le SMIC (Salaire Minimum Interprofessionnel de Croissance) est le salaire horaire minimum légal en France.\n\nEn 2024, le SMIC brut est d’environ 11,65 €/heure, soit environ 1 766,92 € brut/mois pour 35h. En net, ça donne environ 1 398,69 €.\n\nLe SMIC est réévalué chaque année en fonction de l’inflation et de l’évolution des salaires."
+          },
+          {
+            "id": "c7-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Environ 17 % des salariés français sont au SMIC ou très proches."
           },
           {
             "id": "c8",
@@ -470,8 +540,8 @@ export const COURSES = [
     "title": "Le budget : où passe ton argent chaque mois ?",
     "description": "Comprendre les mécanismes économiques qui régissent notre quotidien.",
     "icon": "💰",
-    "color": "#F7A325",
-    "colorBg": "#FEF3DC",
+    "color": "#D4900A",
+    "colorBg": "#FEF8DC",
     "prerequisites": [],
     "lessons": [
       {
@@ -501,7 +571,14 @@ export const COURSES = [
             "id": "c4",
             "emoji": "📜",
             "title": "Identifier les « fuites » dans ton budget",
-            "body": "Les petites dépenses récurrentes sont sournoises. Un café à 3,50 € chaque jour, c’est 105 €/mois et 1 260 €/an.\n\nLes abonnements oubliés sont un classique : la salle de sport où tu ne vas plus, le service de streaming que tu ne regardes pas, l’appli à 4,99 €/mois dont tu as oublié l’existence.\n\nLe premier exercice d’un budget, c’est souvent : « mais où part tout cet argent ?! »\n\n💡 Le savais-tu ?\nSelon une étude, les Français dépensent en moyenne 40 €/mois en abonnements qu’ils n’utilisent pas ou plus."
+            "body": "Les petites dépenses récurrentes sont sournoises. Un café à 3,50 € chaque jour, c’est 105 €/mois et 1 260 €/an.\n\nLes abonnements oubliés sont un classique : la salle de sport où tu ne vas plus, le service de streaming que tu ne regardes pas, l’appli à 4,99 €/mois dont tu as oublié l’existence.\n\nLe premier exercice d’un budget, c’est souvent : « mais où part tout cet argent ?! »"
+          },
+          {
+            "id": "c4-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Selon une étude, les Français dépensent en moyenne 40 €/mois en abonnements qu’ils n’utilisent pas ou plus."
           },
           {
             "id": "c5",
@@ -599,8 +676,8 @@ export const COURSES = [
     "title": "C’est quoi une banque ? (Rôle, fonctionnement, types)",
     "description": "Maîtriser le système bancaire français et les moyens de paiement.",
     "icon": "🏦",
-    "color": "#6C5CE7",
-    "colorBg": "#EDE8FD",
+    "color": "#417561",
+    "colorBg": "#D6EEE6",
     "prerequisites": [],
     "lessons": [
       {
@@ -612,7 +689,14 @@ export const COURSES = [
             "id": "c1",
             "emoji": "🏦",
             "title": "Une banque, c’est quoi exactement ?",
-            "body": "Une banque est un établissement qui reçoit ton argent (dépôts), te le prête quand tu en as besoin (crédits), et te fournit des services de paiement (carte, virement).\n\nEn gros, une banque est un intermédiaire entre ceux qui ont trop d’argent (les épargnants) et ceux qui n’en ont pas assez (les emprunteurs).\n\nC’est un rôle essentiel dans l’économie : sans banques, impossible d’acheter une maison à crédit ou de placer son argent en sécurité.\n\n💡 Le savais-tu ?\nLe mot « banque » vient de l’italien « banca », le banc sur lequel les changeurs de monnaie travaillaient au Moyen Âge à Florence."
+            "body": "Une banque est un établissement qui reçoit ton argent (dépôts), te le prête quand tu en as besoin (crédits), et te fournit des services de paiement (carte, virement).\n\nEn gros, une banque est un intermédiaire entre ceux qui ont trop d’argent (les épargnants) et ceux qui n’en ont pas assez (les emprunteurs).\n\nC’est un rôle essentiel dans l’économie : sans banques, impossible d’acheter une maison à crédit ou de placer son argent en sécurité."
+          },
+          {
+            "id": "c1-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Le mot « banque » vient de l’italien « banca », le banc sur lequel les changeurs de monnaie travaillaient au Moyen Âge à Florence."
           },
           {
             "id": "c2",
@@ -630,13 +714,27 @@ export const COURSES = [
             "id": "c4",
             "emoji": "🔐",
             "title": "Les différents types de banques en France",
-            "body": "Les banques traditionnelles (BNP, SG, Crédit Agricole, LCL, Banque Populaire, Caisse d’Épargne) : agences physiques, conseillers dédiés, gamme complète.\n\nLes banques en ligne (Boursorama, Fortuneo, Hello bank!, Monabanq) : pas d’agence, tout se fait en ligne, frais souvent réduits.\n\nLes néobanques (Revolut, N26, Lydia) : appli mobile avant tout, ouverture de compte ultra rapide, services innovants mais parfois limités.\n\n💡 Le savais-tu ?\nBoursorama a été élue « banque la moins chère » en France pendant plus de 15 années consécutives."
+            "body": "Les banques traditionnelles (BNP, SG, Crédit Agricole, LCL, Banque Populaire, Caisse d’Épargne) : agences physiques, conseillers dédiés, gamme complète.\n\nLes banques en ligne (Boursorama, Fortuneo, Hello bank!, Monabanq) : pas d’agence, tout se fait en ligne, frais souvent réduits.\n\nLes néobanques (Revolut, N26, Lydia) : appli mobile avant tout, ouverture de compte ultra rapide, services innovants mais parfois limités."
+          },
+          {
+            "id": "c4-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Boursorama a été élue « banque la moins chère » en France pendant plus de 15 années consécutives."
           },
           {
             "id": "c5",
             "emoji": "📱",
             "title": "Les banques mutualistes : un modèle à part",
-            "body": "Le Crédit Agricole, le Crédit Mutuel, la Banque Populaire et la Caisse d’Épargne sont des banques mutualistes (ou coopératives).\n\nLeur particularité : elles appartiennent à leurs clients (appelés « sociétaires »), pas à des actionnaires en Bourse.\n\nEn théorie, leur objectif est de servir leurs membres plutôt que de maximiser les profits. En pratique, elles ressemblent de plus en plus aux banques classiques.\n\n💡 Le savais-tu ?\nLe Crédit Agricole est la plus grande banque coopérative au monde et la première banque en France par nombre de clients."
+            "body": "Le Crédit Agricole, le Crédit Mutuel, la Banque Populaire et la Caisse d’Épargne sont des banques mutualistes (ou coopératives).\n\nLeur particularité : elles appartiennent à leurs clients (appelés « sociétaires »), pas à des actionnaires en Bourse.\n\nEn théorie, leur objectif est de servir leurs membres plutôt que de maximiser les profits. En pratique, elles ressemblent de plus en plus aux banques classiques."
+          },
+          {
+            "id": "c5-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Le Crédit Agricole est la plus grande banque coopérative au monde et la première banque en France par nombre de clients."
           },
           {
             "id": "c6",
@@ -750,8 +848,8 @@ export const COURSES = [
     "title": "Compte courant, compte épargne : les bases",
     "description": "Maîtriser le système bancaire français et les moyens de paiement.",
     "icon": "🏦",
-    "color": "#6C5CE7",
-    "colorBg": "#EDE8FD",
+    "color": "#417561",
+    "colorBg": "#D6EEE6",
     "prerequisites": [
       "c2-1"
     ],
@@ -765,7 +863,14 @@ export const COURSES = [
             "id": "c1",
             "emoji": "🏦",
             "title": "Le compte courant : ton compte du quotidien",
-            "body": "Le compte courant (ou compte de dépôt), c’est le compte où tu reçois ton salaire et d’où partent tes dépenses.\n\nIl est associé à un IBAN (International Bank Account Number), ton identifiant bancaire unique. C’est ce numéro que tu donnes pour recevoir un virement.\n\nLe compte courant ne rapporte généralement rien : ton argent y dort à 0 % d’intérêt. C’est un compte pour utiliser, pas pour épargner.\n\n💡 Le savais-tu ?\nEn France, environ 99 % des adultes possèdent au moins un compte courant. C’est presque universel."
+            "body": "Le compte courant (ou compte de dépôt), c’est le compte où tu reçois ton salaire et d’où partent tes dépenses.\n\nIl est associé à un IBAN (International Bank Account Number), ton identifiant bancaire unique. C’est ce numéro que tu donnes pour recevoir un virement.\n\nLe compte courant ne rapporte généralement rien : ton argent y dort à 0 % d’intérêt. C’est un compte pour utiliser, pas pour épargner."
+          },
+          {
+            "id": "c1-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "En France, environ 99 % des adultes possèdent au moins un compte courant. C’est presque universel."
           },
           {
             "id": "c2",
@@ -801,7 +906,14 @@ export const COURSES = [
             "id": "c7",
             "emoji": "⚖️",
             "title": "Multi-banque : tu as le droit d’avoir plusieurs comptes",
-            "body": "Rien ne t’oblige à tout avoir dans la même banque. Tu peux avoir un compte courant chez Boursorama, un Livret A au Crédit Agricole, et un LEP à la Caisse d’Épargne.\n\nC’est même souvent malin : tu profites des avantages de chaque établissement.\n\nAttention cependant : tu ne peux avoir qu’un seul Livret A et un seul LDDS, tous établissements confondus. C’est la loi.\n\n💡 Le savais-tu ?\nAvoir deux Livrets A est illégal et peut entraîner des pénalités fiscales. L’administration vérifie régulièrement via le fichier FICOBA."
+            "body": "Rien ne t’oblige à tout avoir dans la même banque. Tu peux avoir un compte courant chez Boursorama, un Livret A au Crédit Agricole, et un LEP à la Caisse d’Épargne.\n\nC’est même souvent malin : tu profites des avantages de chaque établissement.\n\nAttention cependant : tu ne peux avoir qu’un seul Livret A et un seul LDDS, tous établissements confondus. C’est la loi."
+          },
+          {
+            "id": "c7-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Avoir deux Livrets A est illégal et peut entraîner des pénalités fiscales. L’administration vérifie régulièrement via le fichier FICOBA."
           },
           {
             "id": "c8",
@@ -887,8 +999,8 @@ export const COURSES = [
     "title": "Carte bancaire, virement, prélèvement : les moyens de paiement",
     "description": "Maîtriser le système bancaire français et les moyens de paiement.",
     "icon": "🏦",
-    "color": "#6C5CE7",
-    "colorBg": "#EDE8FD",
+    "color": "#417561",
+    "colorBg": "#D6EEE6",
     "prerequisites": [
       "c2-2"
     ],
@@ -914,7 +1026,14 @@ export const COURSES = [
             "id": "c3",
             "emoji": "💳",
             "title": "Le sans contact et Apple/Google Pay",
-            "body": "Le paiement sans contact (NFC) te permet de payer jusqu’à 50 € sans taper ton code. Tu poses ta carte ou ton téléphone et c’est réglé.\n\nApple Pay, Google Pay et Samsung Pay utilisent la même technologie NFC mais via ton téléphone. Pas de plafond de 50 € dans ce cas car l’authentification se fait par Face ID ou empreinte.\n\nC’est sécurisé : ton vrai numéro de carte n’est jamais transmis au commerçant. Un « token » (numéro virtuel) est utilisé à la place.\n\n💡 Le savais-tu ?\nEn France, plus de 70 % des paiements par carte sont désormais sans contact."
+            "body": "Le paiement sans contact (NFC) te permet de payer jusqu’à 50 € sans taper ton code. Tu poses ta carte ou ton téléphone et c’est réglé.\n\nApple Pay, Google Pay et Samsung Pay utilisent la même technologie NFC mais via ton téléphone. Pas de plafond de 50 € dans ce cas car l’authentification se fait par Face ID ou empreinte.\n\nC’est sécurisé : ton vrai numéro de carte n’est jamais transmis au commerçant. Un « token » (numéro virtuel) est utilisé à la place."
+          },
+          {
+            "id": "c3-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "En France, plus de 70 % des paiements par carte sont désormais sans contact."
           },
           {
             "id": "c4",
@@ -932,7 +1051,14 @@ export const COURSES = [
             "id": "c6",
             "emoji": "💸",
             "title": "Le chèque : bientôt de l’histoire ancienne ?",
-            "body": "La France est l’un des derniers pays européens à encore utiliser massivement le chèque. Mais son usage chute d’année en année.\n\nUn chèque est valable 1 an et 8 jours. Après, il est périmé.\n\nInconvénients : lent (à encaisser), risqué (chèque en bois = sans provision), et il faut l’envoyer par courrier ou se déplacer.\n\n💡 Le savais-tu ?\nLes Pays-Bas ont supprimé le chèque en 2002. Le Royaume-Uni avait prévu de le faire en 2018 mais a fait marche arrière face aux protestations."
+            "body": "La France est l’un des derniers pays européens à encore utiliser massivement le chèque. Mais son usage chute d’année en année.\n\nUn chèque est valable 1 an et 8 jours. Après, il est périmé.\n\nInconvénients : lent (à encaisser), risqué (chèque en bois = sans provision), et il faut l’envoyer par courrier ou se déplacer."
+          },
+          {
+            "id": "c6-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Les Pays-Bas ont supprimé le chèque en 2002. Le Royaume-Uni avait prévu de le faire en 2018 mais a fait marche arrière face aux protestations."
           },
           {
             "id": "c7",
@@ -1042,8 +1168,8 @@ export const COURSES = [
     "title": "Banque en ligne vs banque traditionnelle",
     "description": "Maîtriser le système bancaire français et les moyens de paiement.",
     "icon": "🏦",
-    "color": "#6C5CE7",
-    "colorBg": "#EDE8FD",
+    "color": "#417561",
+    "colorBg": "#D6EEE6",
     "prerequisites": [
       "c2-1"
     ],
@@ -1063,7 +1189,14 @@ export const COURSES = [
             "id": "c2",
             "emoji": "💼",
             "title": "Banque en ligne : tout depuis ton canapé",
-            "body": "Les banques en ligne (Boursorama, Fortuneo, Hello bank!, Monabanq, BforBank) n’ont pas d’agences. Tout se fait en ligne ou par téléphone.\n\nGros avantage : les frais sont beaucoup plus bas. La carte bancaire est souvent gratuite, même en Gold ou Premier.\n\nLa plupart sont des filiales de grandes banques : Boursorama appartient à la SG, Hello bank! à BNP, BforBank au Crédit Agricole. Tes dépôts sont donc couverts par le FGDR.\n\n💡 Le savais-tu ?\nBoursorama annonce des économies moyennes de 275 € par an pour un client qui quitte une banque traditionnelle."
+            "body": "Les banques en ligne (Boursorama, Fortuneo, Hello bank!, Monabanq, BforBank) n’ont pas d’agences. Tout se fait en ligne ou par téléphone.\n\nGros avantage : les frais sont beaucoup plus bas. La carte bancaire est souvent gratuite, même en Gold ou Premier.\n\nLa plupart sont des filiales de grandes banques : Boursorama appartient à la SG, Hello bank! à BNP, BforBank au Crédit Agricole. Tes dépôts sont donc couverts par le FGDR."
+          },
+          {
+            "id": "c2-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Boursorama annonce des économies moyennes de 275 € par an pour un client qui quitte une banque traditionnelle."
           },
           {
             "id": "c3",
@@ -1093,7 +1226,14 @@ export const COURSES = [
             "id": "c7",
             "emoji": "⚖️",
             "title": "Changer de banque : la mobilité bancaire",
-            "body": "Depuis la loi Macron de 2017, changer de banque est simple grâce au « mandat de mobilité bancaire ».\n\nTu ouvres un compte dans ta nouvelle banque et tu signes le mandat. Elle se charge de transférer tes prélèvements et virements automatiques.\n\nLe processus prend environ 22 jours ouvrés. Tu n’as presque rien à faire.\n\n💡 Le savais-tu ?\nMalgré la simplification, seulement 4 à 5 % des Français changent de banque chaque année. La force de l’habitude !"
+            "body": "Depuis la loi Macron de 2017, changer de banque est simple grâce au « mandat de mobilité bancaire ».\n\nTu ouvres un compte dans ta nouvelle banque et tu signes le mandat. Elle se charge de transférer tes prélèvements et virements automatiques.\n\nLe processus prend environ 22 jours ouvrés. Tu n’as presque rien à faire."
+          },
+          {
+            "id": "c7-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Malgré la simplification, seulement 4 à 5 % des Français changent de banque chaque année. La force de l’habitude !"
           },
           {
             "id": "c8",
@@ -1179,8 +1319,8 @@ export const COURSES = [
     "title": "Les frais bancaires : ce que ta banque te coûte vraiment",
     "description": "Maîtriser le système bancaire français et les moyens de paiement.",
     "icon": "🏦",
-    "color": "#6C5CE7",
-    "colorBg": "#EDE8FD",
+    "color": "#417561",
+    "colorBg": "#D6EEE6",
     "prerequisites": [
       "c2-2"
     ],
@@ -1200,7 +1340,14 @@ export const COURSES = [
             "id": "c2",
             "emoji": "💼",
             "title": "Les frais de tenue de compte",
-            "body": "C’est le frais de base : ta banque te facture pour… avoir un compte chez elle. Oui, c’est ironique.\n\nEn banque traditionnelle, c’est généralement entre 1 et 3 € par mois (12 à 36 €/an).\n\nEn banque en ligne : généralement 0 €. C’est l’un des premiers arguments pour changer.\n\n💡 Le savais-tu ?\nLes frais de tenue de compte n’existaient quasiment pas avant 2015. Les banques les ont généralisés face à la baisse des taux d’intérêt."
+            "body": "C’est le frais de base : ta banque te facture pour… avoir un compte chez elle. Oui, c’est ironique.\n\nEn banque traditionnelle, c’est généralement entre 1 et 3 € par mois (12 à 36 €/an).\n\nEn banque en ligne : généralement 0 €. C’est l’un des premiers arguments pour changer."
+          },
+          {
+            "id": "c2-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Les frais de tenue de compte n’existaient quasiment pas avant 2015. Les banques les ont généralisés face à la baisse des taux d’intérêt."
           },
           {
             "id": "c3",
@@ -1314,8 +1461,8 @@ export const COURSES = [
     "title": "Le découvert bancaire : mode d’emploi",
     "description": "Maîtriser le système bancaire français et les moyens de paiement.",
     "icon": "🏦",
-    "color": "#6C5CE7",
-    "colorBg": "#EDE8FD",
+    "color": "#417561",
+    "colorBg": "#D6EEE6",
     "prerequisites": [
       "c2-2"
     ],
@@ -1347,7 +1494,14 @@ export const COURSES = [
             "id": "c4",
             "emoji": "🔐",
             "title": "Le cercle vicieux du découvert permanent",
-            "body": "Le piège classique : tu es à découvert en fin de mois, ton salaire arrive et couvre le trou, mais tu repasses à découvert 15 jours plus tard. Et ainsi de suite.\n\nLes frais s’accumulent chaque mois. Tu paies pour être dans le rouge, ce qui te met encore plus dans le rouge.\n\nSi tu es dans cette situation, il vaut mieux demander un petit crédit à taux fixe pour solder le découvert. Le taux sera souvent moins élevé que les agios.\n\n💡 Le savais-tu ?\nEnviron 30 % des Français sont régulièrement à découvert au moins une fois par an."
+            "body": "Le piège classique : tu es à découvert en fin de mois, ton salaire arrive et couvre le trou, mais tu repasses à découvert 15 jours plus tard. Et ainsi de suite.\n\nLes frais s’accumulent chaque mois. Tu paies pour être dans le rouge, ce qui te met encore plus dans le rouge.\n\nSi tu es dans cette situation, il vaut mieux demander un petit crédit à taux fixe pour solder le découvert. Le taux sera souvent moins élevé que les agios."
+          },
+          {
+            "id": "c4-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Environ 30 % des Français sont régulièrement à découvert au moins une fois par an."
           },
           {
             "id": "c5",
@@ -1445,8 +1599,8 @@ export const COURSES = [
     "title": "Pourquoi épargner ? Le fonds d’urgence",
     "description": "Construire et faire fructifier son épargne en toute sécurité.",
     "icon": "💎",
-    "color": "#00B4A6",
-    "colorBg": "#E6F7F6",
+    "color": "#2BA090",
+    "colorBg": "#D6F5EF",
     "prerequisites": [],
     "lessons": [
       {
@@ -1470,7 +1624,14 @@ export const COURSES = [
             "id": "c3",
             "emoji": "💰",
             "title": "Pourquoi 3 à 6 mois ?",
-            "body": "3 mois si tu as un CDI stable, pas de personnes à charge, et des dépenses maîtrisées.\n\n6 mois (ou plus) si tu es freelance, en CDD, en situation familiale complexe, ou si tu as des crédits en cours.\n\nL’idée : si tu perds ton revenu demain, tu dois pouvoir vivre normalement le temps de te retourner, sans stress et sans emprunter.\n\n💡 Le savais-tu ?\nSelon une étude de l’IFOP, 40 % des Français ne pourraient pas faire face à une dépense imprévue de 1 000 €."
+            "body": "3 mois si tu as un CDI stable, pas de personnes à charge, et des dépenses maîtrisées.\n\n6 mois (ou plus) si tu es freelance, en CDD, en situation familiale complexe, ou si tu as des crédits en cours.\n\nL’idée : si tu perds ton revenu demain, tu dois pouvoir vivre normalement le temps de te retourner, sans stress et sans emprunter."
+          },
+          {
+            "id": "c3-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Selon une étude de l’IFOP, 40 % des Français ne pourraient pas faire face à une dépense imprévue de 1 000 €."
           },
           {
             "id": "c4",
@@ -1578,8 +1739,8 @@ export const COURSES = [
     "title": "Le Livret A et le LDDS : ton épargne sans risque",
     "description": "Construire et faire fructifier son épargne en toute sécurité.",
     "icon": "💎",
-    "color": "#00B4A6",
-    "colorBg": "#E6F7F6",
+    "color": "#2BA090",
+    "colorBg": "#D6F5EF",
     "prerequisites": [
       "c3-1"
     ],
@@ -1593,7 +1754,14 @@ export const COURSES = [
             "id": "c1",
             "emoji": "🛡️",
             "title": "Le Livret A : la star de l’épargne française",
-            "body": "Le Livret A est LE produit d’épargne le plus populaire en France. Plus de 55 millions de Français en détiennent un.\n\nCréé en 1818, il a plus de 200 ans d’histoire. C’est le plus vieux produit d’épargne encore en activité en France.\n\nIl est proposé par toutes les banques, mais rappel : tu n’as le droit qu’à un seul Livret A.\n\n💡 Le savais-tu ?\nLe Livret A a été créé par Benjamin Delessert à la demande du baron Louis, ministre des Finances de Louis XVIII."
+            "body": "Le Livret A est LE produit d’épargne le plus populaire en France. Plus de 55 millions de Français en détiennent un.\n\nCréé en 1818, il a plus de 200 ans d’histoire. C’est le plus vieux produit d’épargne encore en activité en France.\n\nIl est proposé par toutes les banques, mais rappel : tu n’as le droit qu’à un seul Livret A."
+          },
+          {
+            "id": "c1-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Le Livret A a été créé par Benjamin Delessert à la demande du baron Louis, ministre des Finances de Louis XVIII."
           },
           {
             "id": "c2",
@@ -1611,7 +1779,14 @@ export const COURSES = [
             "id": "c4",
             "emoji": "🔢",
             "title": "Où va l’argent de ton Livret A ?",
-            "body": "Ton argent ne dort pas dans un coffre. Il est centralisé par la Caisse des Dépôts et Consignations (CDC).\n\nLa CDC utilise ces fonds pour financer le logement social en France. Environ 60 % de l’encours du Livret A sert à construire des HLM.\n\nC’est un circuit unique au monde : ton épargne personnelle finance directement une mission d’intérêt général.\n\n💡 Le savais-tu ?\nL’encours total des Livrets A en France dépasse 400 milliards d’euros. C’est une somme colossale qui finance des centaines de milliers de logements."
+            "body": "Ton argent ne dort pas dans un coffre. Il est centralisé par la Caisse des Dépôts et Consignations (CDC).\n\nLa CDC utilise ces fonds pour financer le logement social en France. Environ 60 % de l’encours du Livret A sert à construire des HLM.\n\nC’est un circuit unique au monde : ton épargne personnelle finance directement une mission d’intérêt général."
+          },
+          {
+            "id": "c4-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "L’encours total des Livrets A en France dépasse 400 milliards d’euros. C’est une somme colossale qui finance des centaines de milliers de logements."
           },
           {
             "id": "c5",
@@ -1733,8 +1908,8 @@ export const COURSES = [
     "title": "Le LEP : le livret réservé aux revenus modestes",
     "description": "Construire et faire fructifier son épargne en toute sécurité.",
     "icon": "💎",
-    "color": "#00B4A6",
-    "colorBg": "#E6F7F6",
+    "color": "#2BA090",
+    "colorBg": "#D6F5EF",
     "prerequisites": [
       "c3-2"
     ],
@@ -1748,7 +1923,14 @@ export const COURSES = [
             "id": "c1",
             "emoji": "🛡️",
             "title": "C’est quoi le LEP ?",
-            "body": "Le LEP (Livret d’Épargne Populaire) est un livret réglementé réservé aux personnes aux revenus modestes.\n\nSon gros avantage : un taux supérieur au Livret A. Le LEP est souvent le meilleur placement sans risque disponible en France.\n\nComme le Livret A, il est exonéré d’impôt et de prélèvements sociaux. Et l’argent est disponible à tout moment.\n\n💡 Le savais-tu ?\nLe LEP est souvent surnommé le « livret oublié » : des millions de Français y ont droit mais ne le savent pas."
+            "body": "Le LEP (Livret d’Épargne Populaire) est un livret réglementé réservé aux personnes aux revenus modestes.\n\nSon gros avantage : un taux supérieur au Livret A. Le LEP est souvent le meilleur placement sans risque disponible en France.\n\nComme le Livret A, il est exonéré d’impôt et de prélèvements sociaux. Et l’argent est disponible à tout moment."
+          },
+          {
+            "id": "c1-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Le LEP est souvent surnommé le « livret oublié » : des millions de Français y ont droit mais ne le savent pas."
           },
           {
             "id": "c2",
@@ -1864,8 +2046,8 @@ export const COURSES = [
     "title": "L’intérêt composé : la 8e merveille du monde",
     "description": "Construire et faire fructifier son épargne en toute sécurité.",
     "icon": "💎",
-    "color": "#00B4A6",
-    "colorBg": "#E6F7F6",
+    "color": "#2BA090",
+    "colorBg": "#D6F5EF",
     "prerequisites": [
       "c3-1"
     ],
@@ -1897,7 +2079,14 @@ export const COURSES = [
             "id": "c4",
             "emoji": "🔢",
             "title": "La règle de 72 : un raccourci mental",
-            "body": "La règle de 72 te permet de calculer en combien de temps ton argent double.\n\nFormule : 72 ÷ taux d’intérêt = nombre d’années pour doubler.\n\nExemples : à 3 %, ton argent double en 24 ans. À 6 %, en 12 ans. À 8 %, en 9 ans. À 12 %, en 6 ans.\n\n💡 Le savais-tu ?\nCette règle apparaît pour la première fois dans un ouvrage du mathématicien italien Luca Pacioli en 1494."
+            "body": "La règle de 72 te permet de calculer en combien de temps ton argent double.\n\nFormule : 72 ÷ taux d’intérêt = nombre d’années pour doubler.\n\nExemples : à 3 %, ton argent double en 24 ans. À 6 %, en 12 ans. À 8 %, en 9 ans. À 12 %, en 6 ans."
+          },
+          {
+            "id": "c4-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Cette règle apparaît pour la première fois dans un ouvrage du mathématicien italien Luca Pacioli en 1494."
           },
           {
             "id": "c5",
@@ -2019,8 +2208,8 @@ export const COURSES = [
     "title": "Le Livret Jeune et le CEL : les autres livrets",
     "description": "Construire et faire fructifier son épargne en toute sécurité.",
     "icon": "💎",
-    "color": "#00B4A6",
-    "colorBg": "#E6F7F6",
+    "color": "#2BA090",
+    "colorBg": "#D6F5EF",
     "prerequisites": [
       "c3-2"
     ],
@@ -2034,7 +2223,14 @@ export const COURSES = [
             "id": "c1",
             "emoji": "🛡️",
             "title": "Le Livret Jeune : réservé aux 12-25 ans",
-            "body": "Le Livret Jeune est accessible uniquement si tu as entre 12 et 25 ans. C’est un livret réglementé comme le Livret A.\n\nPlafond : 1 600 €. Petit, mais le taux est souvent supérieur ou égal au Livret A (chaque banque fixe son propre taux, avec un minimum égal au Livret A).\n\nLes intérêts sont 100 % exonérés d’impôt, comme le Livret A.\n\n💡 Le savais-tu ?\nCertaines banques proposent un taux de 3 à 4 % sur le Livret Jeune pour attirer les jeunes clients. C’est souvent le meilleur taux garanti disponible."
+            "body": "Le Livret Jeune est accessible uniquement si tu as entre 12 et 25 ans. C’est un livret réglementé comme le Livret A.\n\nPlafond : 1 600 €. Petit, mais le taux est souvent supérieur ou égal au Livret A (chaque banque fixe son propre taux, avec un minimum égal au Livret A).\n\nLes intérêts sont 100 % exonérés d’impôt, comme le Livret A."
+          },
+          {
+            "id": "c1-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Certaines banques proposent un taux de 3 à 4 % sur le Livret Jeune pour attirer les jeunes clients. C’est souvent le meilleur taux garanti disponible."
           },
           {
             "id": "c2",
@@ -2052,7 +2248,14 @@ export const COURSES = [
             "id": "c4",
             "emoji": "🔢",
             "title": "Le PEL : le Plan Épargne Logement",
-            "body": "Le PEL est le grand frère du CEL. C’est un produit d’épargne bloquée (minimum 4 ans) lié au logement.\n\nPlafond : 61 200 €. Tu dois verser au minimum 540 € par an.\n\nLe taux est fixé à l’ouverture et garanti pour toute la durée du plan. Les PEL récents offrent un taux d’environ 2 à 2,25 %.\n\nIntérêt principal : le droit à un prêt immobilier à taux préférentiel. Mais en période de taux bas, cet avantage est souvent inexistant.\n\n💡 Le savais-tu ?\nLes vieux PEL ouverts dans les années 2000 offraient des taux de 2,5 à 4,5 % garantis. Ceux qui les ont gardés ont fait une très bonne affaire."
+            "body": "Le PEL est le grand frère du CEL. C’est un produit d’épargne bloquée (minimum 4 ans) lié au logement.\n\nPlafond : 61 200 €. Tu dois verser au minimum 540 € par an.\n\nLe taux est fixé à l’ouverture et garanti pour toute la durée du plan. Les PEL récents offrent un taux d’environ 2 à 2,25 %.\n\nIntérêt principal : le droit à un prêt immobilier à taux préférentiel. Mais en période de taux bas, cet avantage est souvent inexistant."
+          },
+          {
+            "id": "c4-fact",
+            "type": "funFact",
+            "emoji": "💡",
+            "title": "Le savais-tu ?",
+            "body": "Les vieux PEL ouverts dans les années 2000 offraient des taux de 2,5 à 4,5 % garantis. Ceux qui les ont gardés ont fait une très bonne affaire."
           },
           {
             "id": "c5",

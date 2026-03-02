@@ -204,7 +204,7 @@ const styles = StyleSheet.create({
     shadowRadius: 8,
     elevation: 2,
   },
-  lessonDone:   { borderColor: C.teal, backgroundColor: '#F5FFFE' },
+  lessonDone:   { borderColor: C.teal, backgroundColor: C.tealBg },
   lessonLocked: { opacity: 0.55 },
 
   lessonNum: {

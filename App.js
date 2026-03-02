@@ -1,16 +1,17 @@
 import {
-  InstrumentSans_400Regular,
-  InstrumentSans_600SemiBold
-} from '@expo-google-fonts/instrument-sans';
+  Inter_400Regular,
+  Inter_600SemiBold,
+} from '@expo-google-fonts/inter';
 import { JetBrainsMono_500Medium } from '@expo-google-fonts/jetbrains-mono';
-import { Syne_800ExtraBold } from '@expo-google-fonts/syne';
+import { Montserrat_800ExtraBold } from '@expo-google-fonts/montserrat';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { useFonts } from 'expo-font';
+import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
-import { ActivityIndicator, Platform, View } from 'react-native';
+import { Platform } from 'react-native';
 import Svg, { Circle, Path } from 'react-native-svg';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
@@ -25,6 +26,9 @@ import QuizResultScreen  from './src/screens/QuizResultScreen';
 import QuizScreen        from './src/screens/QuizScreen';
 import { useUserStore }  from './src/store/userStore';
 import { C, F }          from './src/theme/tokens';
+
+// Keep the native splash screen visible while fonts + store load
+SplashScreen.preventAutoHideAsync().catch(() => {});
 
 const Stack = createNativeStackNavigator();
 const Tab   = createBottomTabNavigator();
@@ -127,9 +131,9 @@ export default function App() {
   const hydrated    = useUserStore((s) => s.hydrated);
 
   const [fontsLoaded, fontError] = useFonts({
-    Syne_800ExtraBold,
-    InstrumentSans_400Regular,
-    InstrumentSans_600SemiBold,
+    Montserrat_800ExtraBold,
+    Inter_400Regular,
+    Inter_600SemiBold,
     JetBrainsMono_500Medium,
   });
 
@@ -137,13 +141,14 @@ export default function App() {
     hydrate().then(() => checkStreak());
   }, []);
 
-  if ((!fontsLoaded && !fontError) || !hydrated) {
-    return (
-      <View style={{ flex: 1, backgroundColor: C.bg, alignItems: 'center', justifyContent: 'center' }}>
-        <ActivityIndicator color={C.teal} size="large" />
-      </View>
-    );
-  }
+  // Hide the native splash once both fonts and store are ready
+  const ready = (fontsLoaded || !!fontError) && hydrated;
+  useEffect(() => {
+    if (ready) SplashScreen.hideAsync().catch(() => {});
+  }, [ready]);
+
+  // Return null while loading — native splash screen is covering the UI
+  if (!ready) return null;
 
   return (
     <SafeAreaProvider>

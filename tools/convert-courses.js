@@ -23,13 +23,13 @@ const OUTPUT = path.join(__dirname, '../src/data/courses.js');
 // Group 2 = Banque             (purple)
 // Group 3 = Épargne            (teal)
 const GROUP_THEME = {
-  '1': { color: '#F7A325', colorBg: '#FEF3DC', groupIcon: '💰',
+  '1': { color: '#D4900A', colorBg: '#FEF8DC', groupIcon: '💰',
          groupTitle: 'Économie de base',
          desc: 'Comprendre les mécanismes économiques qui régissent notre quotidien.' },
-  '2': { color: '#6C5CE7', colorBg: '#EDE8FD', groupIcon: '🏦',
+  '2': { color: '#417561', colorBg: '#D6EEE6', groupIcon: '🏦',
          groupTitle: 'Banque & Paiements',
          desc: 'Maîtriser le système bancaire français et les moyens de paiement.' },
-  '3': { color: '#00B4A6', colorBg: '#E6F7F6', groupIcon: '💎',
+  '3': { color: '#2BA090', colorBg: '#D6F5EF', groupIcon: '💎',
          groupTitle: 'Épargne',
          desc: 'Construire et faire fructifier son épargne en toute sécurité.' },
 };
@@ -61,8 +61,7 @@ function cardEmoji(groupNum, cardIndex) {
 
 function buildBody(card) {
   const parts = [card.text.join('\n\n')];
-  if (card.funFact) parts.push('💡 Le savais-tu ?\n' + card.funFact);
-  if (card.example) parts.push('📌 Exemple\n'      + card.example);
+  if (card.example) parts.push('📌 Exemple\n' + card.example);
   return parts.join('\n\n');
 }
 
@@ -115,17 +114,28 @@ function convertCourse(src) {
   const courseId = numToId(src.number);
   const lessonId = courseId + '-l1';
 
-  const cards = src.content.map((card, i) => {
-    const isLast = i === src.content.length - 1;
-    const entry  = {
+  const cards = [];
+  src.content.forEach((card, i) => {
+    // Main lesson card
+    cards.push({
       id:    'c' + (i + 1),
       emoji: cardEmoji(groupNum, i),
       title: card.title,
       body:  buildBody(card),
-    };
-    if (isLast) entry.highlight = true;
-    return entry;
+    });
+    // Fun fact → its own separate card
+    if (card.funFact) {
+      cards.push({
+        id:   'c' + (i + 1) + '-fact',
+        type: 'funFact',
+        emoji: '💡',
+        title: 'Le savais-tu ?',
+        body:  card.funFact,
+      });
+    }
   });
+  // Mark the very last card
+  if (cards.length > 0) cards[cards.length - 1].highlight = true;
 
   const quiz = src.quiz.map((q, i) => ({
     id:          'q' + (i + 1),

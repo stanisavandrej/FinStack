@@ -280,7 +280,7 @@ const styles = StyleSheet.create({
     elevation: 3,
   },
   cardLocked: {
-    backgroundColor: '#FAFAFA',
+    backgroundColor: C.bg,
     borderColor: C.track,
     shadowOpacity: 0,
     elevation: 0,
