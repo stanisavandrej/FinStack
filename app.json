@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "FinStack",
+    "slug": "finstack",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FBF8F3"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.finstack.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FBF8F3"
+      },
+      "package": "com.finstack.app"
+    },
+    "newArchEnabled": false,
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
