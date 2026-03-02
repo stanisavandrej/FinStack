@@ -1,19 +1,19 @@
 export const C = {
-  bg:       '#FBF8F3',
+  bg:       '#F5F8F7',   // soft off-white with mint hint
   white:    '#FFFFFF',
-  teal:     '#00B4A6',
-  tealBg:   '#E6F7F6',
-  amber:    '#F7A325',
-  navy:     '#12213A',
-  grey:     '#8A8070',
-  border:   '#E8E2D9',
-  track:    '#EDE8E0',
+  teal:     '#2BA090',   // medium mint-teal (primary accent)
+  tealBg:   '#D6F5EF',   // light mint background
+  amber:    '#FAD02E',   // moodboard golden yellow
+  navy:     '#333333',   // charcoal (replaces deep navy)
+  grey:     '#517979',   // muted teal-grey
+  border:   '#C1E1C5',   // sage green border
+  track:    '#EDF5EE',   // light sage progress track
 };
 
 export const F = {
-  h:    'Syne_800ExtraBold',
-  body: 'InstrumentSans_400Regular',
-  semi: 'InstrumentSans_600SemiBold',
+  h:    'Montserrat_800ExtraBold',
+  body: 'Inter_400Regular',
+  semi: 'Inter_600SemiBold',
   mono: 'JetBrainsMono_500Medium',
 };
 

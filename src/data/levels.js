@@ -35,8 +35,8 @@ export const LEVELS = [
     title: 'Débutant',
     subtitle: 'Argent · Banque · Épargne — les fondamentaux',
     icon: '🌱',
-    color: '#00B4A6',
-    colorBg: '#E6F7F6',
+    color: '#2BA090',
+    colorBg: '#D6F5EF',
     courses: BEGINNER_COURSES,
   },
   {
@@ -44,8 +44,8 @@ export const LEVELS = [
     title: 'Intermédiaire',
     subtitle: 'Approfondissez vos connaissances financières',
     icon: '📈',
-    color: '#6C5CE7',
-    colorBg: '#EDE8FD',
+    color: '#417561',
+    colorBg: '#D6EEE6',
     courses: INTERMEDIATE_COURSES,
   },
   {
@@ -53,8 +53,8 @@ export const LEVELS = [
     title: 'Avancé',
     subtitle: 'Maîtrisez les stratégies financières avancées',
     icon: '🎯',
-    color: '#E17055',
-    colorBg: '#FDECEA',
+    color: '#517979',
+    colorBg: '#E0EEEE',
     courses: ADVANCED_COURSES,
   },
 ];

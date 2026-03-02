@@ -23,10 +23,10 @@ function BackIcon() {
   );
 }
 
-const CORRECT_COLOR = '#00B4A6';
-const WRONG_COLOR   = '#E17055';
-const CORRECT_BG    = '#E6F7F6';
-const WRONG_BG      = '#FDECEA';
+const CORRECT_COLOR = '#2BA090';
+const WRONG_COLOR   = '#D4A574';
+const CORRECT_BG    = '#D6F5EF';
+const WRONG_BG      = '#FAF0E6';
 
 export default function QuizScreen({ navigation, route }) {
   const { courseId, lessonId } = route.params;

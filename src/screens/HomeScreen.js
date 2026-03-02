@@ -247,14 +247,14 @@ const styles = StyleSheet.create({
   },
   headerRight:  { flexDirection: 'row', alignItems: 'center', gap: S.sm, marginTop: 4 },
   streakBadge:  {
-    backgroundColor: '#FFF4E0',
+    backgroundColor: '#FEFADC',
     borderRadius: R.pill,
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderWidth: 1,
-    borderColor: '#F7A325',
+    borderColor: C.amber,
   },
-  streakTxt: { fontFamily: F.semi, fontSize: 13, color: '#B37A00' },
+  streakTxt: { fontFamily: F.semi, fontSize: 13, color: '#9A6800' },
   bellBtn: {
     width: 42, height: 42,
     borderRadius: 21,
